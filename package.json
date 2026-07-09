@@ -1,0 +1,13 @@
+{
+  "name": "tiktok-vx-bot",
+  "version": "2.0.0",
+  "description": "Telegram bot that replaces TikTok links with vxtiktok for previews (grammY, ESM, topic-aware)",
+  "type": "module",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "grammy": "^1.44.0"
+  }
+}
